@@ -1,0 +1,104 @@
+# ============================================================
+# Python / bytecode
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# Environments
+# ============================================================
+.env
+.venv
+venv/
+env/
+ENV/
+
+# ============================================================
+# Model weights / checkpoints (download separately)
+# ============================================================
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.pkl
+*.pkl.json
+*.bin
+*.npy
+*.npz
+
+# Pretrained text/vision encoders (see README)
+clip-vit-base-patch32/
+albert-base-v2/
+
+# ============================================================
+# Datasets & annotations (see README for download)
+# ============================================================
+data/
+view-of-delft-dataset/
+prompt_talk2sensors/
+
+# ============================================================
+# Training / experiment artifacts
+# ============================================================
+work_dirs/
+keep_ckpt/
+logs/
+vis_all_model/
+feature_heatmaps_split/
+analysis_results/
+exps/
+futr3d_converted_instances_3d/
+futr3d_resultspts_bbox/
+*.log
+
+# ============================================================
+# Vendored upstream reference repo (not imported at runtime;
+# see README — upstream: ZhanYang-nwpu/Mono3DVG)
+# ============================================================
+Mono3DVG/
+
+# ============================================================
+# Node / tooling (unrelated to the project)
+# ============================================================
+node_modules/
+package.json
+package-lock.json
+
+# ============================================================
+# IDE / editor / local config
+# ============================================================
+.vscode/
+.idea/
+.claude/
+.qwen/
+
+# ============================================================
+# Scratch / personal notes
+# ============================================================
+notebook.txt
+profile_results.csv
+down.py
+=3.0.0
+
+# ============================================================
+# mmdet3d mim cache (generated)
+# ============================================================
+mmdet3d/.mim/
+
+# ============================================================
+# OS / misc
+# ============================================================
+.DS_Store
+Thumbs.db
+*~
